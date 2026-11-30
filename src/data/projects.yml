@@ -258,7 +258,8 @@
       - "给 AI 出图换装时替换服装段落"
       - "找版型与工艺写法（省道、门襟、衬里、扣件）"
       - "看同一设计师怎么把街头和不同风格混在一起"
-  featured: true
+  hidden: true
+  featured: false
   order: 6
 
 - slug: sticker-library-cn

@@ -35,6 +35,8 @@ export interface Project {
   repo?: string;
   stars: number;
   featured: boolean;
+  /** true 时从首页、项目页和详情路由中隐藏 */
+  hidden?: boolean;
   order: number;
 }
 
@@ -42,6 +44,7 @@ const parsed = parse(projectsRaw) as Project[];
 const starOverrides = starsJson as Record<string, number>;
 
 export const projects: Project[] = parsed
+  .filter((project) => project.hidden !== true)
   .map((project) => ({
     ...project,
     stars: starOverrides[project.slug] ?? project.stars ?? 0,
