@@ -222,7 +222,8 @@
     useCases:
       - "角色设计和服装灵感"
       - "做九宫格设定图"
-  featured: true
+  hidden: true
+  featured: false
   order: 5
 
 - slug: outfit-db-cn
