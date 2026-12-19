@@ -89,20 +89,17 @@
   stars: 768
 
   downloadsTitle: "素材包下载"
-  downloadsNote: "脸库和服装库使用迅雷网盘，姿势库使用百度网盘；三个库各一条链接。"
+  downloadsNote: "三个库统一通过盘宝 PanBao 页面下载；进入后可选择夸克 / 迅雷 / 百度线路。"
   downloads:
-    - provider: xunlei
+    - provider: panbao
       label: 脸库
-      url: https://pan.xunlei.com/s/VP6tg2ruaifqyrnzz5lzBdnKA1?pwd=ewt6
-      password: ewt6
-    - provider: baidu
+      url: https://panbao.party/r/1-499-ai-1007
+    - provider: panbao
       label: 姿势库
-      url: https://pan.baidu.com/s/1rY8E88d19xabnoBGhex4zg?pwd=vsf6
-      password: vsf6
-    - provider: xunlei
+      url: https://panbao.party/r/ai-drawing-pose-library
+    - provider: panbao
       label: 服装库
-      url: https://pan.xunlei.com/s/VP6tgFmWnWfCg0Xll2VhG9I5A1?pwd=4ch7
-      password: 4ch7
+      url: https://panbao.party/r/ai-drawing-costume-library
   detail:
     intro: "AI 绘图素材库中文版，把脸、姿势和服装拆成可检索的参考库，适合给 AI 绘图找角色、动作和服装参考。"
     highlights:

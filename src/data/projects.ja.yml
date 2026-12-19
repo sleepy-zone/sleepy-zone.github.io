@@ -46,20 +46,17 @@ ai-ref-library-cn:
   resourceNote: "3 ライブラリ · 4,345 点"
 
   downloadsTitle: 素材パックのダウンロード
-  downloadsNote: "顔と服装は迅雷ドライブ、ポーズは Baidu ドライブです。各ライブラリ 1 本のリンクです。"
+  downloadsNote: "3 ライブラリとも盤宝 PanBao ページからダウンロードします。ページを開いて夸克 / 迅雷 / Baidu の回線を選べます。"
   downloads:
-    - provider: xunlei
+    - provider: panbao
       label: 顔ライブラリ
-      url: https://pan.xunlei.com/s/VP6tg2ruaifqyrnzz5lzBdnKA1?pwd=ewt6
-      password: ewt6
-    - provider: baidu
+      url: https://panbao.party/r/1-499-ai-1007
+    - provider: panbao
       label: ポーズライブラリ
-      url: https://pan.baidu.com/s/1rY8E88d19xabnoBGhex4zg?pwd=vsf6
-      password: vsf6
-    - provider: xunlei
+      url: https://panbao.party/r/ai-drawing-pose-library
+    - provider: panbao
       label: 服装ライブラリ
-      url: https://pan.xunlei.com/s/VP6tgFmWnWfCg0Xll2VhG9I5A1?pwd=4ch7
-      password: 4ch7
+      url: https://panbao.party/r/ai-drawing-costume-library
   imageAlt: AI イラスト参考素材ライブラリ
   detail:
     intro: "顔・ポーズ・服装を検索可能なコレクションに分けた、AI 绘图向けの中国語参考ライブラリです。"

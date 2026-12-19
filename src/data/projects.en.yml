@@ -46,20 +46,17 @@ ai-ref-library-cn:
   resourceNote: "3 libraries · 4,345 items"
 
   downloadsTitle: Download the packs
-  downloadsNote: "Faces and outfits use Xunlei Drive; poses use Baidu Drive. One link per library."
+  downloadsNote: "All three libraries download through PanBao. Open a library link and choose Quark, Xunlei or Baidu on the page."
   downloads:
-    - provider: xunlei
+    - provider: panbao
       label: Faces
-      url: https://pan.xunlei.com/s/VP6tg2ruaifqyrnzz5lzBdnKA1?pwd=ewt6
-      password: ewt6
-    - provider: baidu
+      url: https://panbao.party/r/1-499-ai-1007
+    - provider: panbao
       label: Poses
-      url: https://pan.baidu.com/s/1rY8E88d19xabnoBGhex4zg?pwd=vsf6
-      password: vsf6
-    - provider: xunlei
+      url: https://panbao.party/r/ai-drawing-pose-library
+    - provider: panbao
       label: Outfits
-      url: https://pan.xunlei.com/s/VP6tgFmWnWfCg0Xll2VhG9I5A1?pwd=4ch7
-      password: 4ch7
+      url: https://panbao.party/r/ai-drawing-costume-library
   imageAlt: AI drawing reference library
   detail:
     intro: "A Chinese reference library that splits faces, poses and outfits into searchable collections for AI drawing."
