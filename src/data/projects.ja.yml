@@ -73,22 +73,14 @@ char-db-cn:
   desc: 髪型・服装・ポーズ・組み立てを扱う、二次元キャラの着せ替えライブラリ。
   resourceNote: "2,347 枚 · 髪型 306 / 服 1,760"
   downloadsTitle: 素材パックのダウンロード
-  downloadsNote: "原図パック 191 MB（原図 1,027 枚 + 線画 281 枚）、単品画像パック 465 MB（1,320 枚）。どちらのパックも Quarkドライブと迅雷ドライブの 2 本ずつ、中身は同じです。"
+  downloadsNote: "原図パック 191 MB（原図 1,027 枚 + 線画 281 枚）、単品画像パック 465 MB（1,320 枚）。どちらのパックも盤宝 PanBao ページからダウンロードし、夸克 / 迅雷の回線を選べます。"
   downloads:
-    - provider: quark
+    - provider: panbao
       label: 原図パック
-      url: https://pan.quark.cn/s/b18c3791645b
-    - provider: xunlei
-      label: 原図パック
-      url: https://pan.xunlei.com/s/VP6taL3v0z9hKwOzDXhJxh6TA1?pwd=ycnb
-      password: ycnb
-    - provider: quark
+      url: https://panbao.party/r/char-db-originals
+    - provider: panbao
       label: 単品パック
-      url: https://pan.quark.cn/s/adb9f57434be
-    - provider: xunlei
-      label: 単品パック
-      url: https://pan.xunlei.com/s/VP6taYv-Y8LL17B9cqBZBY9OA1?pwd=27dz
-      password: 27dz
+      url: https://panbao.party/r/char-db-garments
   imageAlt: 二次元キャラ着せ替えライブラリ
   detail:
     intro: "髪型・服装・ポーズ・組み立てを行単位で組み合わせられる、キャラ設定と着せ替えの参考ライブラリです。"
